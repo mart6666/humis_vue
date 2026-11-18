@@ -1,5 +1,6 @@
 <script setup>
 
+import FacultyListing from "@/views/Faculty-and-staff/FacultyListing.vue";
 </script>
 
 <template>
@@ -8,8 +9,11 @@
 
     <div class="links">
       <a href="#"> New Faculty</a>
-      <a href="#"> Faculty Listing</a>
-      <a href="#"> Staff Listing</a>
+
+      <router-link :to="{name: 'new-listing'} ">New Listing</router-link>
+      <router-link :to="{name: 'faculty-listing'} ">Faculty Listing</router-link>
+      <router-link :to="{name: 'staff-listing'} ">Staff Listing</router-link>
+
     </div>
   </section>
 </template>
@@ -28,6 +32,10 @@ section.faculty-nav {
 
       &:hover {
         text-decoration: underline;
+      }
+
+      &.router-link-exact-active {
+        font-weight: bold;
       }
 
     }
