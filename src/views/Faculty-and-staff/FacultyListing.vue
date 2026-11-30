@@ -1,12 +1,11 @@
 <script setup>
-
+import PersonTypeList from "@/views/faculty-and-staff/PersonTypeList.vue";
 </script>
 
 <template>
-  <h5>
 
-  </h5>
-  <p>this should be my faculty listing content file</p>
+  <person-type-list type="faculty"/>
+
 </template>
 
 <style scoped>
