@@ -8,9 +8,7 @@ import FacultyListing from "@/views/Faculty-and-staff/FacultyListing.vue";
     <h4>Faculty &amp; Staff </h4>
 
     <div class="links">
-      <a href="#"> New Faculty</a>
-
-      <router-link :to="{name: 'new-listing'} ">New Listing</router-link>
+      <router-link :to="{name: 'new-faculty'} ">New Faculty</router-link>
       <router-link :to="{name: 'faculty-listing'} ">Faculty Listing</router-link>
       <router-link :to="{name: 'staff-listing'} ">Staff Listing</router-link>
 
