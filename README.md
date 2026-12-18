@@ -1,6 +1,6 @@
 # website
 
-This template should help get you started developing with Vue 3 in Vite.
+This is my humis vue project. Please take in count that to see the content for Undergraduate Students you have to refresh the page (I didn't know how to fix that) Thanks for all the things we learn this semester Nik!! 
 
 ## Recommended IDE Setup
 
